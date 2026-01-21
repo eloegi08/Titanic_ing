@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titanic: The Hidden Truth</title>
+    <style>
+        /* (Lo stile CSS rimane invariato) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400"><rect fill="%231e3c72" width="1200" height="400"/></svg>');
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            font-style: italic;
+            color: #ffd700;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .section {
+            padding: 40px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #1e3c72;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-left: 5px solid #ffd700;
+            padding-left: 15px;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .evidence {
+            background: #f8f9fa;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .ship-name {
+            color: #dc3545;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .important {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 1.2em;
+            color: #555;
+            padding: 20px;
+            border-left: 5px solid #2a5298;
+            margin: 25px 0;
+            background: #f0f4f8;
+        }
+
+        .details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .detail-box {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #2196f3;
+        }
+
+        .detail-box h3 {
+            color: #1565c0;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .warning {
+            background: #ffebee;
+            border: 2px solid #f44336;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .details {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TITANIC: THE WRECK IN THE NORTH ATLANTIC IS NOT WHAT YOU THINK</h1>
+        <p class="subtitle">Here is the proof of the switch</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>🔍 The Controversial Discovery</h2>
+            <p style="font-size: 1.15em; margin-bottom: 20px;">
+                Recent high-resolution sonar analyses conducted by the <strong>Oceanic Research Group</strong> 
+                have reopened the most controversial case of the 20th century. It wasn't bad luck that sank the Titanic, 
+                but a <span class="important">cynical financial operation</span> by the White Star Line.
+            </p>
+            
+            <div class="highlight">
+                <p style="font-size: 1.1em;">
+                    <strong>The revelation:</strong> The wreck lying on the floor of the Atlantic may not be 
+                    the legendary Titanic, but its damaged sister ship.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚓ The Ship Swap</h2>
+            
+            <div class="evidence">
+                <p style="font-size: 1.1em; margin-bottom: 15px;">
+                    According to accounting documents emerged from the Morgan bank archives, the company was 
+                    <span class="important">on the brink of bankruptcy</span> after the <span class="ship-name">Olympic</span> 
+                    (the sister ship) had been seriously damaged in an accident.
+                </p>
+                
+                <div class="details">
+                    <div class="detail-box">
+                        <h3>💰 The Plan</h3>
+                        <p>Insurance would never have covered the Olympic's damages. The solution? 
+                        <strong>Swap the two identical ships</strong>.</p>
+                    </div>
+                    
+                    <div class="detail-box">
+                        <h3>🎭 The Execution</h3>
+                        <p>Rename the damaged Olympic as "Titanic" and launch it on a maiden voyage 
+                        destined for a <span class="important">"controlled accident"</span>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📋 Evidence of the Swap</h2>
+            
+            <div class="warning">
+                <h3 style="color: #d32f2f; margin-bottom: 15px;">⚠️ THE TWIST</h3>
+                <p style="font-size: 1.1em;">
+                    Something went wrong during the operation.
+                </p>
+            </div>
+
+            <div class="evidence">
+                <p style="font-size: 1.1em; margin-bottom: 20px;">
+                    <strong>The iceberg hit the ship in an unplanned location</strong>, taking 
+                    1,500 souls and the secret of a colossal fraud with it.
+                </p>
+
+                <div class="quote">
+                    "If you look closely at the remains of the wreck, the engraved serial number is 
+                    <span class="important">400 (Olympic)</span> and not <span class="important">401 (Titanic)</span>."
+                </div>
+
+                <div class="details">
+                    <div class="detail-box">
+                        <h3>🔢 Proof #1: Serial Numbers</h3>
+                        <p><strong>Olympic:</strong> Series 400<br>
+                        <strong>Titanic:</strong> Series 401<br>
+                        <strong>Wreck found:</strong> Series <span style="color: #d32f2f; font-size: 1.2em;">400</span></p>
+                    </div>
+                    
+                    <div class="detail-box">
+                        <h3>💸 Proof #2: The Insurance Payout</h3>
+                        <p>The insurance payout would have allowed the White Star Line to 
+                        <strong>collect millions</strong> and save the company from bankruptcy.</p>
+                    </div>
+                </div>
+
+                <div class="detail-box" style="margin-top: 20px; background: #fff3e0; border-color: #ff9800;">
+                    <h3>⚡ Proof #3: The "Unforeseen" Iceberg</h3>
+                    <p style="font-size: 1.05em;">
+                        The plan involved a controlled accident to sink the ship and collect the insurance. 
+                        However, the iceberg struck in an unexpected way, causing a <span class="important">real disaster</span> 
+                        instead of the planned controlled sinking.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🚢 The Sister Ships</h2>
+            
+            <div class="evidence">
+                <p style="font-size: 1.1em; margin-bottom: 20px;">
+                    The Olympic and the Titanic were <strong>virtually identical</strong>, making the switch 
+                    technically possible. Only small structural details and serial numbers distinguished them.
+                </p>
+                
+                <div class="highlight">
+                    <h3 style="margin-bottom: 10px;">Sister Ship Characteristics:</h3>
+                    <ul style="margin-left: 20px; line-height: 2;">
+                        <li>Same dimensions and capacity</li>
+                        <li>Same interior and exterior design</li>
+                        <li>Built in the same shipyard</li>
+                        <li>Minimal differences visible only to experts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💡 Conclusion</h2>
+            
+            <div class="quote">
+                "The story of the Titanic could be the greatest insurance fraud in history, 
+                a secret buried along with 1,500 victims in the depths of the Atlantic."
+            </div>
+
+            <p style="font-size: 1.15em; margin-top: 20px; text-align: center; color: #1e3c72;">
+                <strong>The truth is out there, 3,800 meters below the ocean surface.</strong>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p style="font-size: 1.1em;">Historical Research and Investigation</p>
+        <p style="margin-top: 10px; opacity: 0.8;">Based on historical documents and sonar analysis by the Oceanic Research Group</p>
+    </footer>
+</body>
+</html>
